@@ -1,0 +1,175 @@
+{
+  "schemaVersion": "1.0.0",
+  "repositoryName": "Biblical Historical Map Studio Remote Asset Catalog",
+  "bundledModelsNotice": "The 4 core models (tent_nomadic, altar_stone, watchtower_stone, gate_city) are bundled locally in the application and do not require download.",
+  "assets": [
+    {
+      "assetId": "ship_ancient_merchant",
+      "name": "Ancient Merchant Sailing Ship",
+      "nameAm": "\u12e8\u1325\u1295\u1275 \u12e8\u1295\u130d\u12f5 \u1218\u122d\u12a8\u1265",
+      "description": "Mediterranean round cargo ship (Tarshish / Phoenician gaulos) with curved stem post, square mainsail, side steering oars, and cargo hold.",
+      "libraryCategory": "roads_infra",
+      "category": "ship",
+      "era": "united_kingdom",
+      "suitableEras": [
+        "divided_kingdom",
+        "roman_nt"
+      ],
+      "geographicRegion": "Mediterranean Sea & Phoenician Ports",
+      "dimensionsSummary": "24.5m \u00d7 6.8m \u00d7 14.2m",
+      "scriptureRef": "1 Kings 9:26-28, Jonah 1:3, Acts 27:6-40",
+      "authenticity": "archaeologically_informed",
+      "geographicSuitability": "water",
+      "version": "1.0.0",
+      "downloadUrl": "",
+      "available": false
+    },
+    {
+      "assetId": "boat_galilee_fishing",
+      "name": "Sea of Galilee Fishing Boat",
+      "nameAm": "\u12e8\u1308\u120a\u120b \u12e8\u12d3\u1223 \u121b\u1325\u1218\u1303 \u1300\u120d\u1263",
+      "description": "1st-century freshwater wooden fishing skiff modeled after the Kinneret archaeological boat.",
+      "libraryCategory": "roads_infra",
+      "category": "ship",
+      "era": "gospels",
+      "suitableEras": [
+        "roman_nt"
+      ],
+      "geographicRegion": "Sea of Galilee (Kinneret)",
+      "dimensionsSummary": "8.2m \u00d7 2.3m \u00d7 1.3m",
+      "scriptureRef": "Matthew 4:18-22, Mark 4:35-41, Luke 5:1-7",
+      "authenticity": "archaeologically_informed",
+      "geographicSuitability": "water",
+      "version": "1.0.0",
+      "downloadUrl": "",
+      "available": false
+    },
+    {
+      "assetId": "camel_pack",
+      "name": "Ancient Pack Camel",
+      "nameAm": "\u12e8\u1325\u1295\u1275 \u12e8\u132d\u1290\u1275 \u130d\u1218\u120d",
+      "description": "Single-humped dromedary desert pack camel equipped with woven wool saddle pad, wooden pack tree, and side water skins.",
+      "libraryCategory": "tools",
+      "category": "caravan_camels",
+      "era": "patriarchs",
+      "suitableEras": [
+        "exodus",
+        "judges",
+        "united_kingdom"
+      ],
+      "geographicRegion": "Negev, Sinai & Arabian Trade Corridors",
+      "dimensionsSummary": "2.8m \u00d7 1.1m \u00d7 2.4m",
+      "scriptureRef": "Genesis 24:10-64, Genesis 37:25",
+      "authenticity": "archaeologically_informed",
+      "geographicSuitability": "wilderness",
+      "version": "1.0.0",
+      "downloadUrl": "",
+      "available": false
+    },
+    {
+      "assetId": "caravan_camel_loaded",
+      "name": "Loaded Trade Camel",
+      "nameAm": "\u12e8\u1290\u130b\u12f4 \u132d\u1290\u1275 \u130d\u1218\u120d",
+      "description": "Merchant trade dromedary laden with wicker baskets, frankincense sacks, and ceramic spice jars.",
+      "libraryCategory": "tools",
+      "category": "caravan_camels",
+      "era": "united_kingdom",
+      "suitableEras": [
+        "divided_kingdom",
+        "roman_nt"
+      ],
+      "geographicRegion": "Arabian Incense Route & Levant",
+      "dimensionsSummary": "3.0m \u00d7 1.3m \u00d7 2.6m",
+      "scriptureRef": "1 Kings 10:1-2, Isaiah 60:6",
+      "authenticity": "archaeologically_informed",
+      "geographicSuitability": "wilderness",
+      "version": "1.0.0",
+      "downloadUrl": "",
+      "available": false
+    },
+    {
+      "assetId": "campfire_hearth",
+      "name": "Campfire & Cooking Hearth",
+      "nameAm": "\u12e8\u1230\u1348\u122d \u12a5\u1233\u1275 \u12a5\u1293 \u121b\u1265\u1230\u12eb \u1235\u134d\u122b",
+      "description": "Circular stone-lined nomadic cooking hearth with embers, clay griddle, firewood, and cooking vessel.",
+      "libraryCategory": "tents",
+      "category": "camp",
+      "era": "patriarchs",
+      "suitableEras": [
+        "exodus",
+        "judges"
+      ],
+      "geographicRegion": "Canaan Highlands & Sinai Wilderness",
+      "dimensionsSummary": "1.8m \u00d7 1.8m \u00d7 0.45m",
+      "scriptureRef": "Genesis 18:6-8, Exodus 16:23",
+      "authenticity": "artistic_interpretation",
+      "geographicSuitability": "land",
+      "version": "1.0.0",
+      "downloadUrl": "",
+      "available": false
+    },
+    {
+      "assetId": "encampment_supplies",
+      "name": "Camp Storage & Provisions",
+      "nameAm": "\u12e8\u1230\u1348\u122d \u12d5\u1243\u12ce\u127d \u12a5\u1293 \u12e8\u121b\u12a8\u121b\u127b \u121b\u1230\u122e\u12ce\u127d",
+      "description": "Clustered earthenware storage amphorae, tied grain sacks, leather water bottles, and reed hampers.",
+      "libraryCategory": "tools",
+      "category": "camp",
+      "era": "exodus",
+      "suitableEras": [
+        "patriarchs",
+        "conquest"
+      ],
+      "geographicRegion": "Sinai & Transjordan Encampments",
+      "dimensionsSummary": "2.6m \u00d7 1.6m \u00d7 1.1m",
+      "scriptureRef": "Exodus 16:33, Joshua 9:4-5",
+      "authenticity": "artistic_interpretation",
+      "geographicSuitability": "land",
+      "version": "1.0.0",
+      "downloadUrl": "",
+      "available": false
+    },
+    {
+      "assetId": "military_commander_tent",
+      "name": "Military Command Pavilion",
+      "nameAm": "\u12e8\u1326\u122d \u12a0\u12db\u12e5 \u12f5\u1295\u12b3\u1295",
+      "description": "Field headquarters pavilion with reinforced ridgepole, campaign table, and entry sentry space.",
+      "libraryCategory": "tents",
+      "category": "army",
+      "era": "united_kingdom",
+      "suitableEras": [
+        "divided_kingdom",
+        "roman_nt"
+      ],
+      "geographicRegion": "Jezreel Valley, Shephelah & Levant Battlefields",
+      "dimensionsSummary": "8.8m \u00d7 6.2m \u00d7 3.0m",
+      "scriptureRef": "1 Samuel 17:54, 1 Samuel 26:5-7",
+      "authenticity": "artistic_interpretation",
+      "geographicSuitability": "land",
+      "version": "1.0.0",
+      "downloadUrl": "",
+      "available": false
+    },
+    {
+      "assetId": "military_perimeter_guard",
+      "name": "Military Camp Sentry Post",
+      "nameAm": "\u12e8\u1326\u122d \u1230\u1348\u122d \u1325\u1260\u1243 \u1235\u134d\u122b",
+      "description": "Perimeter sentry guard installation with signal beacon brazier and barricade.",
+      "libraryCategory": "towers",
+      "category": "army",
+      "era": "united_kingdom",
+      "suitableEras": [
+        "judges",
+        "divided_kingdom"
+      ],
+      "geographicRegion": "Judah & Israel Frontier Outposts",
+      "dimensionsSummary": "3.2m \u00d7 3.2m \u00d7 2.4m",
+      "scriptureRef": "1 Samuel 14:15-16, 2 Samuel 18:24",
+      "authenticity": "artistic_interpretation",
+      "geographicSuitability": "land",
+      "version": "1.0.0",
+      "downloadUrl": "",
+      "available": false
+    }
+  ]
+}

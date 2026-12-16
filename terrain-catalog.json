@@ -1,0 +1,164 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedBy": "Biblical Historical Map Studio Phase 5A",
+  "datasets": [
+    {
+      "datasetId": "biblical_terrain_24590_cesium",
+      "name": "Copernicus GLO-90 Levant & Mesopotamia (34\u00b0\u201359\u00b0E, 25\u00b0\u201335\u00b0N)",
+      "description": "Quantized-Mesh 1.0 DEM covering Canaan/Israel, Jordan, Sinai-East, Syria, Lebanon, and Mesopotamia.",
+      "regionIds": [
+        "levant",
+        "jordan_valley_transjordan",
+        "syria_aram",
+        "mesopotamia",
+        "upper_euphrates_asshur",
+        "red_sea_arabia"
+      ],
+      "boundingBox": {
+        "minLon": 33.999583333333334,
+        "minLat": 24.999583333333334,
+        "maxLon": 59.000416666666666,
+        "maxLat": 35.000416666666666
+      },
+      "downloadUrl": "https://github.com/eeyyoobb/voc_study/releases/download/terrain-glo90-v1/glo90_24590_levant_mesopotamia.zip",
+      "sizeBytes": 83683180,
+      "uncompressedSizeBytes": 839657116,
+      "fileCount": 11303,
+      "resolutionMeters": 90,
+      "format": "quantized-mesh-1.0",
+      "minZoom": 0,
+      "maxZoom": 10,
+      "sha256": "3b63157813c8c7d45bd7c074373599c2312a04b3a436c3fc455bc6f1356e1585",
+      "attribution": "Copernicus DEM GLO-90",
+      "license": "Copernicus DEM License (Free and open access, ESA/Airbus)",
+      "version": "1.1.0"
+    },
+    {
+      "datasetId": "biblical_terrain_glo90_cesium",
+      "name": "Copernicus GLO-90 Egypt, Sinai & E. Mediterranean (9\u00b0\u201334\u00b0E, 25\u00b0\u201335\u00b0N)",
+      "description": "Quantized-Mesh 1.0 DEM covering the Nile Delta, Egypt, Sinai-West, Cyrenaica, and the Libyan Desert.",
+      "regionIds": [
+        "egypt_nile",
+        "sinai",
+        "cyrenaica_north_africa",
+        "mediterranean_sea"
+      ],
+      "boundingBox": {
+        "minLon": 8.999583333333334,
+        "minLat": 24.999583333333334,
+        "maxLon": 34.000416666666666,
+        "maxLat": 35.000416666666666
+      },
+      "downloadUrl": "https://github.com/eeyyoobb/voc_study/releases/download/terrain-glo90-v1/glo90_egypt_sinai_cyrenaica.zip",
+      "sizeBytes": 71755865,
+      "uncompressedSizeBytes": 842136537,
+      "fileCount": 11336,
+      "resolutionMeters": 90,
+      "format": "quantized-mesh-1.0",
+      "minZoom": 0,
+      "maxZoom": 10,
+      "sha256": "19440c83484c3a81ac3320688b5aba64d6352b1bca4285f7c1c96bb4eda9d7e6",
+      "attribution": "Copernicus DEM GLO-90",
+      "license": "Copernicus DEM License (Free and open access, ESA/Airbus)",
+      "version": "1.1.0"
+    },
+    {
+      "datasetId": "biblical_terrain_20290_cesium",
+      "name": "Copernicus GLO-90 Greece, Aegean & W. Anatolia (9\u00b0\u201334\u00b0E, 35\u00b0\u201345\u00b0N)",
+      "description": "Quantized-Mesh 1.0 DEM covering Italy/Rome-East, Adriatic, Greece, Macedonia, Cyprus, Aegean Sea, and Western Asia Minor.",
+      "regionIds": [
+        "asia_minor_anatolia",
+        "greece_aegean",
+        "italy_rome",
+        "mediterranean_sea"
+      ],
+      "boundingBox": {
+        "minLon": 8.999583333333334,
+        "minLat": 34.999583333333334,
+        "maxLon": 34.000416666666666,
+        "maxLat": 45.000416666666666
+      },
+      "downloadUrl": "https://github.com/eeyyoobb/voc_study/releases/download/terrain-glo90-v1/glo90_20290_greece_w_anatolia.zip",
+      "sizeBytes": 54885242,
+      "uncompressedSizeBytes": 851753689,
+      "fileCount": 11464,
+      "resolutionMeters": 90,
+      "format": "quantized-mesh-1.0",
+      "minZoom": 0,
+      "maxZoom": 10,
+      "sha256": "329444b539c2a93ee822908039fde9b33b4c57e7d596edf6b8f7fabd1b768a5c",
+      "attribution": "Copernicus DEM GLO-90",
+      "license": "Copernicus DEM License (Free and open access, ESA/Airbus)",
+      "version": "1.1.0"
+    },
+    {
+      "datasetId": "biblical_terrain_24090_cesium",
+      "name": "Copernicus GLO-90 E. Anatolia, Harran & Assyria (34\u00b0\u201359\u00b0E, 35\u00b0\u201345\u00b0N)",
+      "description": "Quantized-Mesh 1.0 DEM covering Eastern Asia Minor, Cappadocia, Cilicia, Harran/Upper Euphrates, Nineveh, and Mt. Ararat.",
+      "regionIds": [
+        "asia_minor_anatolia",
+        "syria_aram",
+        "upper_euphrates_asshur",
+        "armenia_caucasus_ararat"
+      ],
+      "boundingBox": {
+        "minLon": 33.999583333333334,
+        "minLat": 34.999583333333334,
+        "maxLon": 59.000416666666666,
+        "maxLat": 45.000416666666666
+      },
+      "downloadUrl": "https://github.com/eeyyoobb/voc_study/releases/download/terrain-glo90-v1/glo90_24090_e_anatolia_harran.zip",
+      "sizeBytes": 74823762,
+      "uncompressedSizeBytes": 849124000,
+      "fileCount": 11429,
+      "resolutionMeters": 90,
+      "format": "quantized-mesh-1.0",
+      "minZoom": 0,
+      "maxZoom": 10,
+      "sha256": "653d2e9df571228f77d990d096ab3d4541ed7d83936f0c63a349ffb6fd44318c",
+      "attribution": "Copernicus DEM GLO-90",
+      "license": "Copernicus DEM License (Free and open access, ESA/Airbus)",
+      "version": "1.1.0"
+    },
+    {
+      "datasetId": "biblical_glo90_unified_cesium",
+      "name": "Copernicus GLO-90 Biblical World Unified (9\u00b0\u201359\u00b0E, 25\u00b0\u201345\u00b0N)",
+      "description": "Seamless merged Copernicus GLO-90 Quantized-Mesh 1.0 DEM spanning Italy to Persia (9\u00b0\u201359\u00b0E, 25\u00b0\u201345\u00b0N).",
+      "regionIds": [
+        "biblical_world_core",
+        "levant",
+        "egypt_nile",
+        "sinai",
+        "jordan_valley_transjordan",
+        "syria_aram",
+        "mesopotamia",
+        "upper_euphrates_asshur",
+        "asia_minor_anatolia",
+        "greece_aegean",
+        "italy_rome",
+        "armenia_caucasus_ararat",
+        "cyrenaica_north_africa",
+        "mediterranean_sea",
+        "red_sea_arabia"
+      ],
+      "boundingBox": {
+        "minLon": 8.999583333333334,
+        "minLat": 24.999583333333334,
+        "maxLon": 59.000416666666666,
+        "maxLat": 45.000416666666666
+      },
+      "downloadUrl": "https://github.com/eeyyoobb/voc_study/releases/download/terrain-glo90-v1/glo90_biblical_world_unified.zip",
+      "sizeBytes": 290043762,
+      "uncompressedSizeBytes": 3369944940,
+      "fileCount": 44980,
+      "resolutionMeters": 90,
+      "format": "quantized-mesh-1.0",
+      "minZoom": 0,
+      "maxZoom": 10,
+      "sha256": "f746a9705dd5da3023b30053456c2dce1e1a6505f3bf91e569436e5adbcd2231",
+      "attribution": "Copernicus DEM GLO-90",
+      "license": "Copernicus DEM License (Free and open access, ESA/Airbus)",
+      "version": "1.0.0"
+    }
+  ]
+}
